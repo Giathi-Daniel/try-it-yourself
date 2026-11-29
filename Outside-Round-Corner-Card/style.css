@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+@property --clr {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #6b3fb8;
+}
+
+@property --r {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 40px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--clr);
+  animation: colors 9s linear infinite;
+}
+
+@keyframes colors {
+  0%, 100% { --clr: #6b3fb8; }
+  33% { --clr: #3d97c8; }
+  66% { --clr: #3fbe4f; }
+}
+
+.box {
+  position: relative;
+  width: 320px;
+  height: 450px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  --r: 40px;
+  transition: --r 0.5s;
+}
+
+/* the same four cuts on the card and on both rings, pushed out by --o */
+.box,
+.box::before,
+.box::after {
+  --o: 0px;
+  --cut: transparent calc(var(--r) + var(--o)), #000 calc(var(--r) + var(--o) + 1px);
+  mask:
+    radial-gradient(circle at calc(var(--o) * -1) calc(var(--o) * -1), var(--cut)) top left / 51% 51% no-repeat,
+    radial-gradient(circle at calc(100% + var(--o)) calc(var(--o) * -1), var(--cut)) top right / 51% 51% no-repeat,
+    radial-gradient(circle at calc(var(--o) * -1) calc(100% + var(--o)), var(--cut)) bottom left / 51% 51% no-repeat,
+    radial-gradient(circle at calc(100% + var(--o)) calc(100% + var(--o)), var(--cut)) bottom right / 51% 51% no-repeat;
+}
+
+.box::before,
+.box::after {
+  content: '';
+  position: absolute;
+  inset: var(--o);
+}
+
+.box::before {
+  --o: 16px;
+  background: var(--clr);
+}
+
+.box::after {
+  --o: 19px;
+  background: #fff;
+}
+
+.box h2 {
+  position: relative;
+  z-index: 1;
+  font-size: 8em;
+  font-weight: 800;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--clr);
+  background: linear-gradient(var(--clr), var(--clr)) bottom / 100% 0% no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  transition: background-size 0.5s;
+}
+
+.box:hover {
+  --r: 70px;
+}
+
+.box:hover h2 {
+  background-size: 100% 100%;
+}

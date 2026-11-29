@@ -19,6 +19,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [How-APIs-Work](How-APIs-Work) | An animated explainer of an API call: DNS, TCP, TLS, request, middleware, database and response. |
 | [How-Websites-Work](How-Websites-Work) | An animated explainer of what a website is: files, HTML, CSS, JS, the DOM, the render pipeline and the back-end. |
 | [Messy-To-Clean-API](Messy-To-Clean-API) | The same Express route written badly, then cleaned up with security and best practices. |
+| [Outside-Round-Corner-Card](Outside-Round-Corner-Card) | A card with scooped corners and a matching inner frame using CSS masks and @property, with a hover fill. |
 | [Parallax](Parallax) | A 3D parallax effect. |
 | [Ragdoll-Walk](Ragdoll-Walk) | A physics ragdoll on a canvas that walks after your pointer. Grab it, throw it, and it gets back up. |
 | [Stick-Figure-Walk](Stick-Figure-Walk) | A stick figure walking past two trees, made with CSS keyframes. |
