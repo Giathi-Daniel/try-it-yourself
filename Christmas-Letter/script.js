@@ -1,7 +1,6 @@
 const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d');
 
-// Your names come from the link: ?to=Grandma&from=Amina
 const params = new URLSearchParams(location.search);
 const clean = (s, max) => (s || '').replace(/[\u0000-\u001f]/g, '').trim().slice(0, max);
 const TO = clean(params.get('to'), 30) || 'you';
@@ -11,7 +10,7 @@ const MSG = clean(params.get('msg'), 160) ||
 if (params.has('clean')) document.body.classList.add('clean');
 
 const T_OPEN = 1.2, T_SLIDE = 2.3, T_LIFT = 3.8, T_WRITE = 5.2, CPS = 24;
-const T_END = T_WRITE + (MSG.length + TO.length) / CPS;   // when the last letter is written
+const T_END = T_WRITE + (MSG.length + TO.length) / CPS;
 
 let w, h, start = null;
 
@@ -28,7 +27,6 @@ function resize() {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 }
 
-// ------------------------------------------------------------ snow
 const flakes = Array.from({ length: 140 }, () => ({
   x: Math.random(), y: Math.random(), r: 0.6 + Math.random() * 1.8, v: 0.03 + Math.random() * 0.05,
 }));
@@ -43,7 +41,6 @@ function snow(t) {
   });
 }
 
-// ------------------------------------------------------------ envelope + letter
 function wrap(text, maxWidth) {
   const lines = [];
   let line = '';
@@ -58,7 +55,6 @@ function wrap(text, maxWidth) {
   return lines;
 }
 
-// How much of the text is written by time t, one letter at a time
 const typed = (text, t, from) => text.slice(0, Math.max(0, Math.floor((t - from) * CPS)));
 
 function letterSheet(x, y, lw, lh, t, writing) {
@@ -101,35 +97,33 @@ function letterSheet(x, y, lw, lh, t, writing) {
 
 function scene(t) {
   const cx = w / 2;
-  const ew = Math.min(w * 0.5, h * 0.62);   // envelope size
+  const ew = Math.min(w * 0.5, h * 0.62);
   const eh = ew * 0.62;
   const fade = 1 - ease(clamp01((t - T_LIFT) / 1.1));
   const ey = h * 0.55 + (1 - ease(clamp01(t / 0.9))) * 30 + (1 - fade) * h * 0.4;
   const top = ey - eh / 2;
 
-  // the letter's final size on screen
   const LW = Math.min(w * 0.7, h * 1.05, 560);
   const LH = LW * 0.58;
 
-  const open = ease(clamp01((t - T_OPEN) / 0.9));       // 0 = flap closed, 1 = flap up
-  const slide = ease(clamp01((t - T_SLIDE) / 1.3));     // letter coming out
-  const lift = ease(clamp01((t - T_LIFT) / 1.2));       // letter to the centre
+  const open = ease(clamp01((t - T_OPEN) / 0.9));
+  const slide = ease(clamp01((t - T_SLIDE) / 1.3));
+  const lift = ease(clamp01((t - T_LIFT) / 1.2));
 
-  // letter rect: starts tucked inside, then grows to the middle of the screen
   const lw = lerp(ew * 0.88, LW, lift);
   const lh = lerp(eh * 0.8, LH, lift);
   const ly = lerp(lerp(ey, top - eh * 0.25, slide), h * 0.47, lift);
 
   ctx.globalAlpha = fade;
-  ctx.fillStyle = '#8a2f2f';                             // back of the envelope
+  ctx.fillStyle = '#8a2f2f';
   ctx.fillRect(cx - ew / 2, top, ew, eh);
-  if (open > 0.5) flap(cx, top, ew, eh, open);           // open flap sits behind the letter
+  if (open > 0.5) flap(cx, top, ew, eh, open);
   ctx.globalAlpha = 1;
 
   if (fade > 0.01 || lift > 0) letterSheet(cx, ly, lw, lh, t, lift >= 1);
 
   ctx.globalAlpha = fade;
-  ctx.fillStyle = '#a33a36';                             // front pocket
+  ctx.fillStyle = '#a33a36';
   ctx.beginPath();
   ctx.moveTo(cx - ew / 2, top);
   ctx.lineTo(cx, ey + eh * 0.05);
@@ -145,7 +139,7 @@ function scene(t) {
 }
 
 function flap(cx, top, ew, eh, open) {
-  const tip = top + eh * 0.55 * Math.cos(open * Math.PI);   // folds up and over
+  const tip = top + eh * 0.55 * Math.cos(open * Math.PI);
   ctx.fillStyle = open > 0.5 ? '#7a2828' : '#b8433e';
   ctx.beginPath();
   ctx.moveTo(cx - ew / 2, top);
@@ -153,7 +147,6 @@ function flap(cx, top, ew, eh, open) {
   ctx.lineTo(cx + ew / 2, top);
   ctx.closePath();
   ctx.fill();
-  // a small wax seal on the closed flap
   if (open < 0.3) {
     ctx.fillStyle = '#f2b84b';
     ctx.beginPath();
@@ -162,7 +155,6 @@ function flap(cx, top, ew, eh, open) {
   }
 }
 
-// ------------------------------------------------------------ candle
 function candle(t, x, base, LW) {
   const show = ease(clamp01((t - T_END - 0.2) / 0.8));
   if (!show) return;
@@ -209,7 +201,6 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 
-// "Make your own": builds a link with the names in it. Text is only ever drawn on the canvas.
 const panel = document.getElementById('panel');
 document.getElementById('make').addEventListener('click', () => { panel.hidden = !panel.hidden; });
 panel.addEventListener('submit', async (e) => {
