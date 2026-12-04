@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Mum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Playfair+Display:ital,wght@1,600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="c"></canvas>
+
+  <button class="make" id="make">Make your own</button>
+  <form class="panel" id="panel" hidden>
+    <label>To <input name="to" maxlength="30" placeholder="Mum"></label>
+    <label>From <input name="from" maxlength="30" placeholder="your name (optional)"></label>
+    <label>Message <textarea name="msg" maxlength="140" rows="3" placeholder="Everything good in me started with you."></textarea></label>
+    <button type="submit">Copy my link</button>
+    <output id="out"></output>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

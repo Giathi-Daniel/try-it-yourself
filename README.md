@@ -16,6 +16,8 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [Day-Night-Toggle](Day-Night-Toggle) | A sun-to-moon switch in pure CSS: one checkbox, no JavaScript. |
 | [Double-Pendulum-Chaos](Double-Pendulum-Chaos) | Six double pendulums started 0.0001 rad apart, showing chaos with coloured trails. |
 | [Fibonacci-Sunflower](Fibonacci-Sunflower) | 1,500 seeds placed at the golden angle, then nudged until the sunflower breaks into spokes. |
+| [For-Mum](For-Mum) | A flower that grows and blooms for Mum, with a note that writes itself. Put in your own names and send it. |
+| [Christmas-Letter](Christmas-Letter) | A letter for someone far away this Christmas: the envelope opens, the note writes itself, a candle lights. |
 | [Gradient-Candy-Buttons](Gradient-Candy-Buttons) | Colourful gradient buttons in pure CSS. |
 | [How-APIs-Work](How-APIs-Work) | An animated explainer of an API call: DNS, TCP, TLS, request, middleware, database and response. |
 | [How-Websites-Work](How-Websites-Work) | An animated explainer of what a website is: files, HTML, CSS, JS, the DOM, the render pipeline and the back-end. |

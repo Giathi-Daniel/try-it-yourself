@@ -1,0 +1,67 @@
+* { margin: 0; box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  background: #0d1526;
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.make {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  padding: 8px 14px;
+  border: 1px solid #ffffff33;
+  border-radius: 999px;
+  background: #ffffff12;
+  color: #eef2f8;
+  font: 500 13px system-ui, sans-serif;
+  cursor: pointer;
+}
+.make:hover { background: #ffffff22; }
+
+.panel {
+  position: fixed;
+  right: 16px;
+  bottom: 60px;
+  width: min(320px, calc(100vw - 32px));
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #16223a;
+  border: 1px solid #ffffff1f;
+  color: #eef2f8;
+  font-size: 13px;
+}
+.panel[hidden] { display: none; }
+.panel label { display: grid; gap: 4px; }
+.panel input, .panel textarea {
+  padding: 8px 10px;
+  border: 1px solid #ffffff26;
+  border-radius: 8px;
+  background: #0d1526;
+  color: inherit;
+  font: inherit;
+  resize: none;
+}
+.panel button {
+  padding: 9px;
+  border: 0;
+  border-radius: 8px;
+  background: #f2b84b;
+  color: #1a1205;
+  font-weight: 700;
+  cursor: pointer;
+}
+.panel output { color: #b8c3d6; word-break: break-all; }
+
+/* ?clean hides the controls, for recording */
+.clean .make, .clean .panel { display: none; }
