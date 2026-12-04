@@ -17,6 +17,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [Double-Pendulum-Chaos](Double-Pendulum-Chaos) | Six double pendulums started 0.0001 rad apart, showing chaos with coloured trails. |
 | [Fibonacci-Sunflower](Fibonacci-Sunflower) | 1,500 seeds placed at the golden angle, then nudged until the sunflower breaks into spokes. |
 | [For-Mum](For-Mum) | A flower that grows and blooms for Mum, with a note that writes itself. Put in your own names and send it. |
+| [For-Dad](For-Dad) | A sunflower that grows for Dad, its seed disc filling in on the golden angle, with a note that writes itself. |
 | [Christmas-Letter](Christmas-Letter) | A letter for someone far away this Christmas: the envelope opens, the note writes itself, a candle lights. |
 | [Gradient-Candy-Buttons](Gradient-Candy-Buttons) | Colourful gradient buttons in pure CSS. |
 | [How-APIs-Work](How-APIs-Work) | An animated explainer of an API call: DNS, TCP, TLS, request, middleware, database and response. |
