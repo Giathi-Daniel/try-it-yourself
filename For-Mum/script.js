@@ -1,7 +1,6 @@
 const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d');
 
-// Names come from the link, so anyone can send their own: ?to=Mama&from=Wanjiru
 const params = new URLSearchParams(location.search);
 const clean = (s, max) => (s || '').replace(/[\u0000-\u001f]/g, '').trim().slice(0, max);
 const TO = clean(params.get('to'), 30) || 'Mum';
@@ -9,7 +8,7 @@ const FROM = clean(params.get('from'), 30);
 const MSG = clean(params.get('msg'), 140) || 'Everything good in me started with you.';
 if (params.has('clean')) document.body.classList.add('clean');
 
-const GOLDEN = Math.PI * (3 - Math.sqrt(5));   // 137.5° in radians
+const GOLDEN = Math.PI * (3 - Math.sqrt(5));
 const PETALS = 55;
 const T_STEM = 2.2, T_BLOOM = 2.4, T_TEXT = 7.4;
 
@@ -27,7 +26,7 @@ function resize() {
   canvas.height = h * dpr;
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-  const side = w > h * 1.1;   // wide screens: flower left, words right
+  const side = w > h * 1.1;
   const size = side ? Math.min(w * 0.17, h * 0.27) : Math.min(w * 0.3, h * 0.17);
   L = side
     ? { side, fx: w * 0.3, fy: h * 0.4, size, ground: h, tx: w * 0.55, ty: h * 0.34, tw: w * 0.41 }
@@ -43,7 +42,6 @@ function petalPath(len) {
   ctx.quadraticCurveTo(len * 0.55, wid, 0, 0);
 }
 
-// k = 0 for the small inner petals, 1 for the big outer ones
 function petal(len, k) {
   ctx.fillStyle = `hsl(${350 - 14 * (1 - k)}, ${72 + 10 * k}%, ${64 + 16 * (1 - k)}%)`;
   ctx.strokeStyle = `hsl(345, 60%, ${42 + 10 * k}%)`;
@@ -68,7 +66,6 @@ function stem(t) {
   }
   ctx.stroke();
 
-  // two leaves unfold once the stem passes them
   [[0.3, -1], [0.5, 1]].forEach(([u, side], n) => {
     const g = easeBack(clamp01((t - 1.0 - n * 0.4) / 1.1));
     if (g <= 0) return;
@@ -89,18 +86,16 @@ function flower(t) {
   ctx.translate(fx, fy);
   ctx.rotate(sway);
 
-  // Outer petals first so the inner ones sit on top, like a dahlia.
   for (let i = PETALS - 1; i >= 0; i--) {
     const grow = easeBack(clamp01((t - T_BLOOM - i * 0.08) / 0.9));
     if (grow <= 0) continue;
     const len = size * (0.35 + 0.75 * Math.sqrt(i / PETALS)) * grow;
     ctx.save();
-    ctx.rotate(i * GOLDEN);   // the sunflower angle
+    ctx.rotate(i * GOLDEN);
     petal(len, i / PETALS);
     ctx.restore();
   }
 
-  // a golden centre, seeds on the golden angle too
   const c = easeOut(clamp01((t - T_BLOOM - 0.6) / 1.2));
   for (let i = 0; i < 70 * c; i++) {
     const r = size * 0.024 * Math.sqrt(i) * 1.6;
@@ -112,7 +107,6 @@ function flower(t) {
   ctx.restore();
 }
 
-// pollen that drifts up once the flower is open
 const pollen = Array.from({ length: 36 }, () => ({ x: Math.random(), y: Math.random(), s: 0.5 + Math.random() }));
 function drift(t) {
   const a = clamp01((t - T_BLOOM - 3) / 2);
@@ -152,7 +146,6 @@ function words(t) {
   ctx.font = `italic 600 ${title}px "Playfair Display", serif`;
   ctx.fillText('For ' + TO, tx, ty + (1 - a) * 14);
 
-  // the message writes itself, one letter at a time
   const size = title * 0.72;
   ctx.font = `500 ${size}px Caveat, cursive`;
   let left = Math.floor(Math.max(0, t - T_TEXT - 1) * 22);
@@ -185,7 +178,6 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 
-// "Make your own": builds a link with the names in it. Text is only ever drawn on the canvas.
 const panel = document.getElementById('panel');
 document.getElementById('make').addEventListener('click', () => { panel.hidden = !panel.hidden; });
 panel.addEventListener('submit', async (e) => {
