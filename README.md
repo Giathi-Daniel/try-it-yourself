@@ -21,6 +21,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [How-Hot-Until-It-Melts](How-Hot-Until-It-Melts) | A 3D hot plate in Three.js that melts ice, chocolate, wax, tin, aluminium, gold, steel and tungsten at their real melting points, glowing in true black-body colours, up to the surface of the Sun. |
 | [How-Fast-Until-It-Breaks](How-Fast-Until-It-Breaks) | A 3D speed ladder in Three.js: an egg, a phone, a watermelon, a car, a brick wall, a window, the ISS and a meteor, each breaking at a real speed from 11 to 69,000 km/h. |
 | [CD-Music-Visualizer](CD-Music-Visualizer) | Drop in any song: a CD spins inside a glowing FFT ring that breathes with the music, with a flow field and a media-player panel. Records a 1080×1920 video for TikTok and Reels. |
+| [Python-Turtle-Lion](Python-Turtle-Lion) | A lion drawn with Python's built-in turtle: a 40-petal mane from paired arcs, layered circles for the face and eyes, mirrored with one loop. |
 | [Christmas-Letter](Christmas-Letter) | A letter for someone far away this Christmas: the envelope opens, the note writes itself, a candle lights. |
 | [Gradient-Candy-Buttons](Gradient-Candy-Buttons) | Colourful gradient buttons in pure CSS. |
 | [How-APIs-Work](How-APIs-Work) | An animated explainer of an API call: DNS, TCP, TLS, request, middleware, database and response. |
