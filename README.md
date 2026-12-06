@@ -20,6 +20,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [For-Dad](For-Dad) | A sunflower that grows for Dad, its seed disc filling in on the golden angle, with a note that writes itself. |
 | [How-Hot-Until-It-Melts](How-Hot-Until-It-Melts) | A 3D hot plate in Three.js that melts ice, chocolate, wax, tin, aluminium, gold, steel and tungsten at their real melting points, glowing in true black-body colours, up to the surface of the Sun. |
 | [How-Fast-Until-It-Breaks](How-Fast-Until-It-Breaks) | A 3D speed ladder in Three.js: an egg, a phone, a watermelon, a car, a brick wall, a window, the ISS and a meteor, each breaking at a real speed from 11 to 69,000 km/h. |
+| [CD-Music-Visualizer](CD-Music-Visualizer) | Drop in any song: a CD spins inside a glowing FFT ring that breathes with the music, with a flow field and a media-player panel. Records a 1080×1920 video for TikTok and Reels. |
 | [Christmas-Letter](Christmas-Letter) | A letter for someone far away this Christmas: the envelope opens, the note writes itself, a candle lights. |
 | [Gradient-Candy-Buttons](Gradient-Candy-Buttons) | Colourful gradient buttons in pure CSS. |
 | [How-APIs-Work](How-APIs-Work) | An animated explainer of an API call: DNS, TCP, TLS, request, middleware, database and response. |
