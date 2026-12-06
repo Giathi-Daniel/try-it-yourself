@@ -1,0 +1,138 @@
+* { margin: 0; box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  background: #050506;
+  overflow: hidden;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* Always a 9:16 frame, centred, as big as the window allows */
+.stage {
+  position: relative;
+  height: 100vh;
+  aspect-ratio: 9 / 16;
+  max-width: 100vw;
+  margin: 0 auto;
+  overflow: hidden;
+  container-type: inline-size;
+  background: #0a0a0c;
+}
+
+#scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.top {
+  position: absolute;
+  top: 7cqw;
+  left: 0;
+  right: 0;
+  display: grid;
+  justify-items: center;
+  gap: 2.4cqw;
+  pointer-events: none;
+}
+
+.question {
+  padding: 1.2cqw 3cqw;
+  background: #ff8a1f;
+  color: #140800;
+  font-weight: 900;
+  font-size: 4.4cqw;
+  letter-spacing: 0.02em;
+  border-radius: 1.2cqw;
+}
+
+.temp {
+  min-width: 34cqw;
+  padding: 1cqw 4cqw;
+  text-align: center;
+  background: #f4f4f4;
+  color: #111;
+  font-weight: 900;
+  font-size: 9.5cqw;
+  font-variant-numeric: tabular-nums;
+  border-radius: 1.6cqw;
+  transition: none;
+}
+
+.caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 66%;
+  display: grid;
+  justify-items: center;
+  gap: 1.4cqw;
+  text-align: center;
+  pointer-events: none;
+}
+
+.caption p { opacity: 0; }
+
+.small {
+  color: #fff;
+  font-weight: 900;
+  font-size: 4.2cqw;
+  letter-spacing: 0.03em;
+  padding: 0.6cqw 2.4cqw;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 1cqw;
+}
+
+.big {
+  padding: 0.8cqw 3cqw;
+  background: #ffd23f;
+  color: #111;
+  font-weight: 900;
+  font-size: 6.2cqw;
+  border-radius: 1cqw;
+  white-space: nowrap;
+}
+
+/* the temperature ladder: one step per object */
+.ladder {
+  position: absolute;
+  left: 4cqw;
+  right: 4cqw;
+  top: 81%;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+  pointer-events: none;
+}
+
+.ladder li {
+  display: grid;
+  justify-items: center;
+  gap: 1cqw;
+  color: #6d6d74;
+  font-weight: 700;
+  font-size: 2.3cqw;
+}
+
+.ladder li::before {
+  content: "";
+  width: 3.4cqw;
+  height: 3.4cqw;
+  border-radius: 50%;
+  border: 0.5cqw solid currentColor;
+}
+
+.ladder li.done { color: #a4a4ab; }
+.ladder li.done::before { background: currentColor; }
+.ladder li.now { color: #ffd23f; transform: scale(1.25); }
+
+.flash {
+  position: absolute;
+  inset: 0;
+  background: #fff8e8;
+  opacity: 0;
+  pointer-events: none;
+}
