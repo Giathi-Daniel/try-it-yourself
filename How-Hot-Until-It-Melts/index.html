@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Hot Until It Melts?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene"></canvas>
+
+    <header class="top">
+      <p class="question">HOW HOT UNTIL IT MELTS?</p>
+      <p class="temp" id="temp">-18 °C</p>
+    </header>
+
+    <section class="caption" id="caption">
+      <p class="small" id="small"></p>
+      <p class="big" id="big"></p>
+    </section>
+
+    <ol class="ladder" id="ladder"></ol>
+    <div class="flash" id="flash"></div>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
