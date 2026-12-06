@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CD Music Visualizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="frame">
+    <canvas id="c" width="1080" height="1920"></canvas>
+  </main>
+
+  <aside class="tools" id="tools">
+    <label class="btn primary">Choose a song<input type="file" id="song" accept="audio/*" hidden></label>
+    <label class="btn">Cover art<input type="file" id="cover" accept="image/*" hidden></label>
+    <input class="field" id="title" placeholder="Title" maxlength="60">
+    <input class="field" id="artist" placeholder="Artist" maxlength="60">
+    <button class="btn" id="play" disabled>Play</button>
+    <button class="btn" id="record" disabled>Record video</button>
+    <p class="note" id="note">Your song stays on your device. Nothing is uploaded.</p>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
