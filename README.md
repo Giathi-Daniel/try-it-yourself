@@ -23,6 +23,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [CD-Music-Visualizer](CD-Music-Visualizer) | Drop in any song: a CD spins inside a glowing FFT ring that breathes with the music, with a flow field and a media-player panel. Records a 1080×1920 video for TikTok and Reels. |
 | [Python-Turtle-Lion](Python-Turtle-Lion) | A lion drawn with Python's built-in turtle: a 40-petal mane from paired arcs, layered circles for the face and eyes, mirrored with one loop. |
 | [Python-Turtle-Christmas-Tree](Python-Turtle-Christmas-Tree) | A Christmas card in Python turtle: night sky, moon, snow, a decorated tree with a solid star, presents, a message and twinkling lights. |
+| [Python-Turtle-Leopard](Python-Turtle-Leopard) | Big Five part 2: a leopard in Python turtle, with broken-ring rosettes, tear lines and jungle leaves. |
 | [C-Terminal-Lion](C-Terminal-Lion) | The same lion in pure C: every pixel from geometry, drawn in the terminal with 24-bit colour half blocks, one shape at a time. |
 | [Christmas-Letter](Christmas-Letter) | A letter for someone far away this Christmas: the envelope opens, the note writes itself, a candle lights. |
 | [Gradient-Candy-Buttons](Gradient-Candy-Buttons) | Colourful gradient buttons in pure CSS. |
