@@ -28,6 +28,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [Python-Turtle-Buffalo](Python-Turtle-Buffalo) | Big Five part 4: a Cape buffalo at a waterhole with an oxpecker on its back, hooked horns and a seamless hump. |
 | [Python-Turtle-Rhino](Python-Turtle-Rhino) | Big Five part 5, the finale: a rhino at dawn with a snowy mountain, mist and a rising sun, curved horn and skin folds. |
 | [Python-Turtle-Sports-Car](Python-Turtle-Sports-Car) | An original wedge sports coupe on a neon city road at dusk, with a striped retro sun, seeded skyline and underglow. |
+| [How-Heavy-Until-It-Crushes](How-Heavy-Until-It-Crushes) | A 3D mass ladder in Three.js, from a feather on a scale to a whale crater, the Moon hitting Earth, the Sun and a black hole. |
 | [C-Terminal-Lion](C-Terminal-Lion) | The same lion in pure C: every pixel from geometry, drawn in the terminal with 24-bit colour half blocks, one shape at a time. |
 | [Christmas-Letter](Christmas-Letter) | A letter for someone far away this Christmas: the envelope opens, the note writes itself, a candle lights. |
 | [Gradient-Candy-Buttons](Gradient-Candy-Buttons) | Colourful gradient buttons in pure CSS. |
