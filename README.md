@@ -18,6 +18,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [Fibonacci-Sunflower](Fibonacci-Sunflower) | 1,500 seeds placed at the golden angle, then nudged until the sunflower breaks into spokes. |
 | [For-Mum](For-Mum) | A flower that grows and blooms for Mum, with a note that writes itself. Put in your own names and send it. |
 | [For-Dad](For-Dad) | A sunflower that grows for Dad, its seed disc filling in on the golden angle, with a note that writes itself. |
+| [GTA-Style-Minimap-AStar](GTA-Style-Minimap-AStar) | A top-down neon city with a rotating minimap and GPS route, where A* searches the road grid and reroutes around a closed bridge. |
 | [GTA-Style-Wanted-Chase](GTA-Style-Wanted-Chase) | A top-down neon city police chase in Canvas, with wanted stars, a helicopter searchlight and police AI that predicts where you are going. |
 | [How-Hot-Until-It-Melts](How-Hot-Until-It-Melts) | A 3D hot plate in Three.js that melts ice, chocolate, wax, tin, aluminium, gold, steel and tungsten at their real melting points, glowing in true black-body colours, up to the surface of the Sun. |
 | [How-Fast-Until-It-Breaks](How-Fast-Until-It-Breaks) | A 3D speed ladder in Three.js: an egg, a phone, a watermelon, a car, a brick wall, a window, the ISS and a meteor, each breaking at a real speed from 11 to 69,000 km/h. |
