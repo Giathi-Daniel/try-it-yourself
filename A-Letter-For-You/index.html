@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Letter For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="sun"></div>
+    <svg viewBox="0 0 1200 500" preserveAspectRatio="none">
+      <path class="far" d="M0 260 C100 200 160 170 250 220 C330 150 380 100 460 170 C560 120 620 140 700 200 C800 110 880 100 960 170 C1060 140 1120 150 1200 180 L1200 500 L0 500Z"/>
+      <path class="mid" d="M0 330 C150 270 260 300 380 280 C520 255 620 320 760 300 C900 280 1020 250 1200 290 L1200 500 L0 500Z"/>
+      <path class="near" d="M0 400 C200 360 340 390 520 375 C700 360 860 400 1200 370 L1200 500 L0 500Z"/>
+      <g class="bloom" id="blooms"></g>
+    </svg>
+    <div id="sky"></div>
+  </div>
+
+  <button class="music" id="music" aria-pressed="false">
+    <span class="ic">
+      <svg class="note" viewBox="0 0 24 24"><path d="M9 3v11.3A4 4 0 1 0 11 18V8h6V3z"/></svg>
+      <span class="eq"><i></i><i></i><i></i></span>
+    </span>
+    <span id="mlabel">Play music</span>
+  </button>
+
+  <main class="stage">
+    <header class="intro">
+      <h1 id="title">A letter for you</h1>
+      <p>Something written just for you</p>
+    </header>
+    <div class="env" id="env">
+      <div class="back"></div>
+      <div class="peek"></div>
+      <div class="front"></div>
+      <div class="flap"></div>
+      <button class="seal" id="seal" aria-label="Open the letter">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <g fill="#fff">
+            <ellipse cx="20" cy="10" rx="6" ry="8"/><ellipse cx="20" cy="30" rx="6" ry="8"/>
+            <ellipse cx="10" cy="20" rx="8" ry="6"/><ellipse cx="30" cy="20" rx="8" ry="6"/>
+          </g>
+          <circle cx="20" cy="20" r="5" fill="#ffd166"/>
+        </svg>
+      </button>
+      <div class="hint">Tap the flower to open</div>
+    </div>
+  </main>
+
+  <section class="letter" aria-live="polite">
+    <article class="paper" id="paper">
+      <h2 id="dear"></h2>
+      <div id="body"></div>
+      <blockquote class="quote" id="quote"><p id="qtext"></p><cite id="qwho"></cite></blockquote>
+      <p class="sign" id="sign"></p>
+      <div class="acts">
+        <a class="again song" id="song" target="_blank" rel="noopener noreferrer" hidden>Listen to our song</a>
+        <button class="again" id="again">Read it again</button>
+        <button class="again mine" id="mine">Make one for someone</button>
+      </div>
+    </article>
+  </section>
+
+  <button class="make" id="make">Make your own</button>
+  <form class="panel" id="panel" hidden>
+    <label>Who is it for? <input name="to" maxlength="30" placeholder="their name"></label>
+    <label>They are my
+      <select name="for">
+        <option value="anyone">someone special</option>
+        <option value="partner">partner</option>
+        <option value="friend">best friend</option>
+        <option value="family">mum, dad or family</option>
+      </select>
+    </label>
+    <label>From <input name="from" maxlength="30" placeholder="your name (optional)"></label>
+    <label>Song link <input name="song" type="url" maxlength="300" placeholder="Boomplay, Spotify or YouTube (optional)"></label>
+    <label>Add a line of your own <textarea name="msg" maxlength="160" rows="2" placeholder="optional"></textarea></label>
+    <button type="submit">Copy my link</button>
+    <output id="out"></output>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
