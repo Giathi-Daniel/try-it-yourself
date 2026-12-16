@@ -32,6 +32,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [Python-Turtle-Sports-Car](Python-Turtle-Sports-Car) | An original wedge sports coupe on a neon city road at dusk, with a striped retro sun, seeded skyline and underglow. |
 | [How-Heavy-Until-It-Crushes](How-Heavy-Until-It-Crushes) | A 3D mass ladder in Three.js, from a feather on a scale to a whale crater, the Moon hitting Earth, the Sun and a black hole. |
 | [C-Terminal-Lion](C-Terminal-Lion) | The same lion in pure C: every pixel from geometry, drawn in the terminal with 24-bit colour half blocks, one shape at a time. |
+| [A-Letter-For-You](A-Letter-For-You) | An envelope that opens to a letter for your partner, best friend or family, with music-box music, a classic quote and your own song link. Put in their name and send it. |
 | [Christmas-Letter](Christmas-Letter) | A letter for someone far away this Christmas: the envelope opens, the note writes itself, a candle lights. |
 | [Gradient-Candy-Buttons](Gradient-Candy-Buttons) | Colourful gradient buttons in pure CSS. |
 | [How-APIs-Work](How-APIs-Work) | An animated explainer of an API call: DNS, TCP, TLS, request, middleware, database and response. |
