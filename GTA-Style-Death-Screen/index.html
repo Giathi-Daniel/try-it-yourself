@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Death Screen Effect in CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game" id="game">
+    <div class="scene"><canvas id="c"></canvas></div>
+    <div class="hud">
+      <span>HEALTH</span>
+      <div class="health"><div class="fill" id="hp"></div></div>
+    </div>
+    <div class="overlay">
+      <h1 class="death">WRECKED</h1>
+      <p class="cause" id="cause"></p>
+    </div>
+    <div class="blackout" id="blackout"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
