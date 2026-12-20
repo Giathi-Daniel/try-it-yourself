@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In-Game Phone UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game" id="game">
+    <canvas id="c"></canvas>
+    <div class="hint" id="hint">Press <b>↑</b> for phone</div>
+    <div class="toast" id="toast"><small>CHEAT ACTIVATED</small><span id="toastText"></span></div>
+
+    <div class="phone" id="phone">
+      <div class="screen">
+        <div class="status"><span id="clock">21:47</span><span class="island"></span><span class="icons">▮▮▮ ▭</span></div>
+
+        <button class="banner" id="banner">
+          <i class="dot boss">B</i>
+          <span><b>Boss</b><br>The package is ready.</span>
+        </button>
+
+        <div class="home" id="home">
+          <div class="time">21:47</div>
+          <div class="date">Friday · Neon City</div>
+          <div class="grid">
+            <button data-open="messages"><i style="--a:#34d399;--b:#059669"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></i>Messages</button>
+            <button data-open="map"><i style="--a:#60a5fa;--b:#2563eb"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></i>Map</button>
+            <button data-open="contacts"><i style="--a:#fbbf24;--b:#d97706"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7z"/></svg></i>Contacts</button>
+            <button data-open="bank"><i style="--a:#a3e635;--b:#4d7c0f"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v2H3zM5 12h3v6H5zm5 0h4v6h-4zm6 0h3v6h-3zM3 19h18v2H3z"/></svg></i>Bank</button>
+            <button data-open="radio"><i style="--a:#f472b6;--b:#be185d"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></i>Radio</button>
+            <button data-open="dialer"><i style="--a:#4ade80;--b:#15803d"><svg viewBox="0 0 24 24"><path d="M6 3l4 4-2 3c1 2 4 5 6 6l3-2 4 4-3 3C10 21 3 14 3 6z"/></svg></i>Phone</button>
+          </div>
+        </div>
+
+        <section class="app" data-app="messages">
+          <header>‹ Boss</header>
+          <div class="thread" id="thread"></div>
+          <div class="typing" id="typing"><i></i><i></i><i></i></div>
+          <button class="reply" id="reply">On my way</button>
+        </section>
+
+        <section class="app" data-app="map">
+          <header>‹ Map</header>
+          <canvas id="mapc"></canvas>
+          <div class="eta"><b>4 min</b> · 1.2 km · Docks</div>
+        </section>
+
+        <section class="app" data-app="contacts">
+          <header>‹ Contacts</header>
+          <ul class="list">
+            <li data-call="Boss"><i class="dot boss">B</i>Boss</li>
+            <li data-call="Doc"><i class="dot doc">D</i>Doc</li>
+            <li data-call="Mechanic"><i class="dot mech">M</i>Mechanic</li>
+            <li data-call="Mom"><i class="dot mom">M</i>Mom</li>
+            <li data-call="Pizza Place"><i class="dot pizza">P</i>Pizza Place</li>
+            <li data-call="Taxi"><i class="dot taxi">T</i>Taxi</li>
+          </ul>
+        </section>
+
+        <section class="app call" data-app="call">
+          <div class="avatar"><i class="dot mech big">M</i></div>
+          <div class="who" id="callWho">Mechanic</div>
+          <div class="state" id="callState">calling…</div>
+          <div class="said" id="said"></div>
+          <button class="hangup" id="hangup">✕</button>
+        </section>
+
+        <section class="app" data-app="bank">
+          <header>‹ Bank</header>
+          <div class="balance"><small>Balance</small><b id="balance">$12,450</b></div>
+          <ul class="tx" id="tx">
+            <li><span>Pizza Place</span><b class="neg">−$18</b></li>
+            <li><span>Fuel</span><b class="neg">−$64</b></li>
+          </ul>
+        </section>
+
+        <section class="app radio" data-app="radio">
+          <header>‹ Radio</header>
+          <div class="station" id="station">NEON FM</div>
+          <div class="freq">104.7</div>
+          <canvas id="eq"></canvas>
+          <div class="song">Midnight Drive · Synthwave</div>
+        </section>
+
+        <section class="app" data-app="dialer">
+          <div class="display" id="display"></div>
+          <div class="keys">
+            <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+            <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+            <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+            <button data-key="*">*</button><button data-key="0">0</button><button data-key="#">#</button>
+          </div>
+        </section>
+
+        <button class="homebar" id="homebar"></button>
+      </div>
+    </div>
+
+    <div class="finger" id="finger"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
