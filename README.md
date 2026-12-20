@@ -25,6 +25,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [How-Hot-Until-It-Melts](How-Hot-Until-It-Melts) | A 3D hot plate in Three.js that melts ice, chocolate, wax, tin, aluminium, gold, steel and tungsten at their real melting points, glowing in true black-body colours, up to the surface of the Sun. |
 | [How-Fast-Until-It-Breaks](How-Fast-Until-It-Breaks) | A 3D speed ladder in Three.js: an egg, a phone, a watermelon, a car, a brick wall, a window, the ISS and a meteor, each breaking at a real speed from 11 to 69,000 km/h. |
 | [CD-Music-Visualizer](CD-Music-Visualizer) | Drop in any song: a CD spins inside a glowing FFT ring that breathes with the music, with a flow field and a media-player panel. Records a 1080×1920 video for TikTok and Reels. |
+| [Mini-GTA-Browser](Mini-GTA-Browser) | The whole GTA-style series as one playable game: neon city, A* GPS minimap, phone missions and cheats, wanted level with police AI, and a CSS death screen. |
 | [Python-Turtle-Lion](Python-Turtle-Lion) | A lion drawn with Python's built-in turtle: a 40-petal mane from paired arcs, layered circles for the face and eyes, mirrored with one loop. |
 | [Python-Turtle-Christmas-Tree](Python-Turtle-Christmas-Tree) | A Christmas card in Python turtle: night sky, moon, snow, a decorated tree with a solid star, presents, a message and twinkling lights. |
 | [Python-Turtle-Leopard](Python-Turtle-Leopard) | Big Five part 2: a leopard in Python turtle, with broken-ring rosettes, tear lines and jungle leaves. |
