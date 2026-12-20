@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini GTA-Style Game in the Browser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game" id="game">
+    <div class="scene"><canvas id="c"></canvas></div>
+
+    <div class="hud">
+      <div class="health"><span>HEALTH</span><div class="bar"><div class="fill" id="hp"></div></div></div>
+      <div class="right">
+        <div class="stars" id="stars"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="money" id="money">$1,250</div>
+      </div>
+      <canvas class="minimap" id="mini"></canvas>
+      <div class="distance" id="distance"></div>
+      <div class="objective" id="objective"></div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <div class="mission" id="mission"><small id="missionNo">MISSION</small><b id="missionName"></b></div>
+
+    <div class="overlay">
+      <h1 class="death">WRECKED</h1>
+      <p class="cause" id="cause">the police got you</p>
+    </div>
+    <div class="passed-wrap">
+      <h1 class="passed-title">JOB DONE</h1>
+      <p class="reward" id="reward">+$5,000</p>
+    </div>
+    <div class="ending" id="ending"><h1>MINI GTA</h1><p>built in the browser · JavaScript · Canvas · CSS</p></div>
+    <div class="blackout" id="blackout"></div>
+
+    <div class="phone" id="phone">
+      <div class="screen">
+        <div class="status"><span id="clock">21:47</span><span class="island"></span><span class="icons">▮▮▮ ▭</span></div>
+        <button class="banner" id="banner">
+          <i class="dot boss">B</i>
+          <span><b>Boss</b><br>Got a job for you.</span>
+        </button>
+        <div class="home" id="home">
+          <div class="time" id="homeTime">21:47</div>
+          <div class="date">Neon City</div>
+          <div class="grid">
+            <button data-open="messages"><i style="--a:#34d399;--b:#059669"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></i>Messages</button>
+            <button data-open="map"><i style="--a:#60a5fa;--b:#2563eb"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></i>Map</button>
+            <button data-open="dialer"><i style="--a:#4ade80;--b:#15803d"><svg viewBox="0 0 24 24"><path d="M6 3l4 4-2 3c1 2 4 5 6 6l3-2 4 4-3 3C10 21 3 14 3 6z"/></svg></i>Phone</button>
+          </div>
+        </div>
+        <section class="app" data-app="messages">
+          <header>‹ Boss</header>
+          <div class="thread" id="thread"></div>
+          <button class="reply" id="reply">On my way</button>
+        </section>
+        <section class="app" data-app="map">
+          <header>‹ Map</header>
+          <div class="mapnote"><b>Waypoint</b><span id="wpName">The Docks</span><button class="setwp" id="setwp">Set route</button></div>
+        </section>
+        <section class="app" data-app="dialer">
+          <div class="display" id="display"></div>
+          <div class="keys">
+            <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+            <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+            <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+            <button data-key="*">*</button><button data-key="0">0</button><button data-key="#">#</button>
+          </div>
+        </section>
+        <button class="homebar" id="homebar"></button>
+      </div>
+    </div>
+    <div class="finger" id="finger"></div>
+    <div class="help" id="help">Arrows steer · Space brakes · P phone</div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
