@@ -1,0 +1,45 @@
+# Can You Beat My Code?
+
+A pause-the-video timing challenge made entirely with code. A beam fires from the centre, and you have to stop it at the exact moment every ring's gap lines up so the beam hits the star. Five levels, each faster, with more rings and a smaller window.
+
+![preview](preview.png)
+
+## Play
+
+Open `index.html` in a browser. Press **Space** or click to stop. Press again to keep going.
+
+## How it's built
+
+`engine.js` is a reusable challenge engine: the hook, the five level timeline, the HUD, the win and miss messages and the playable controls. A challenge only provides two functions:
+
+```js
+defineChallenge({ draw, check });
+```
+
+- `draw(level, t, result)` renders the scene for a level at time `t`
+- `check(level, t)` returns `'win'`, `'close'` or `null`
+
+`three-rings.js` is the first challenge. Each ring spins a whole number of turns per period, so every gap points straight up at the same instant:
+
+```js
+function ringAngles(level, t) {
+  const L = LEVELS[level];
+  const w = (Math.PI * 2) / L.period;
+  return L.turns.map((k) => k * w * (t - L.first));
+}
+```
+
+`winFrames()` scans every 60 fps frame of the video and lists the winning ones, so every level is guaranteed to be beatable on a real frame:
+
+| Level | Chances | Window |
+|---|---|---|
+| 1 Easy | 3 | 15 frames |
+| 2 Normal | 3 | 7 frames |
+| 3 Hard | 2 | 5 frames |
+| 4 Expert | 2 | 3 frames |
+| 5 Extreme | 2 | 2 frames |
+
+## Try it yourself
+
+- Change `turns`, `period` and `gap` in `LEVELS` to design your own levels
+- Make a new challenge file with its own `draw` and `check`, and swap it into `index.html`
