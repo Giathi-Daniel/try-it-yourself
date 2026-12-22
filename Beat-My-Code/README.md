@@ -6,7 +6,12 @@ A pause-the-video timing challenge made entirely with code. A beam fires from th
 
 ## Play
 
-Open `index.html` in a browser. Press **Space** or click to stop. Press again to keep going.
+Press **Space** or click to stop. Press again to keep going.
+
+| Episode | Page | Goal |
+|---|---|---|
+| 01 Three Rings | `index.html` | Stop when every gap lines up and the beam hits the star |
+| 02 Perfect Shot | `perfect-shot.html` | Stop when the ball is inside the hoop. Some shots rim out, and Level 4 needs both balls in at once |
 
 ## How it's built
 
@@ -18,6 +23,7 @@ defineChallenge({ draw, check });
 
 - `draw(level, t, result)` renders the scene for a level at time `t`
 - `check(level, t)` returns `'win'`, `'close'` or `null`
+- `hook` and `hint` are the two lines of instructions
 
 `three-rings.js` is the first challenge. Each ring spins a whole number of turns per period, so every gap points straight up at the same instant:
 
@@ -38,6 +44,8 @@ function ringAngles(level, t) {
 | 3 Hard | 2 | 5 frames |
 | 4 Expert | 2 | 3 frames |
 | 5 Extreme | 2 | 2 frames |
+
+Perfect Shot aims every shot so the ball passes the middle of the net at an exact moment. Rim-outs aim at the front of the rim instead, so they can never be won.
 
 ## Try it yourself
 
