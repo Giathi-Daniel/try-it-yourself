@@ -120,7 +120,7 @@ function render(t, paused = false) {
   const lv = levelAt(t);
   background(t);
   const shown = lv || levelAt(Math.min(LEVEL_TIMES[4][1] - 0.001, Math.max(LEVEL_TIMES[0][0], t)));
-  challenge.draw(shown.index, t - shown.start, resultAt(t));
+  challenge.draw(shown.index, t - shown.start, paused ? resultAt(t) : null);
   header(t, lv);
   if (lv) {
     const fade = 1 - clamp01(lv.local / 0.35);
@@ -129,8 +129,7 @@ function render(t, paused = false) {
       ctx.fillRect(0, 0, W, H);
     }
     if (lv.local < 1.4) text(challenge.hint, W / 2, 1560, 44, `rgba(233, 213, 255, ${1 - clamp01((lv.local - 1) / 0.4)})`, 700);
-    const result = resultAt(t);
-    if (result || paused) verdict(lv, result, paused);
+    if (paused) verdict(lv, resultAt(t), true);
   }
   if (t < HOOK) hook(t);
   payoff(t);
