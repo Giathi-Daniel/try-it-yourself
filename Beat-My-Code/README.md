@@ -6,12 +6,13 @@ A pause-the-video timing challenge made entirely with code. A beam fires from th
 
 ## Play
 
-Press **Space** or click to stop. Press again to keep going.
+Press **Space** or click to stop and see if you won. Press again to keep going. The video version never shows the answer, only the question.
 
 | Episode | Page | Goal |
 |---|---|---|
 | 01 Three Rings | `index.html` | Stop when every gap lines up and the beam hits the star |
 | 02 Perfect Shot | `perfect-shot.html` | Stop when the ball is inside the hoop. Some shots rim out, and Level 4 needs both balls in at once |
+| 03 Sword Gap | `sword-gap.html` | Stop when the sword fits its glowing outline: swinging, spinning, sliding, two at once, then thrown |
 
 ## How it's built
 
