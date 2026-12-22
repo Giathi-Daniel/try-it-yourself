@@ -13,6 +13,7 @@ Press **Space** or click to stop and see if you won. Press again to keep going. 
 | 01 Three Rings | `index.html` | Stop when every gap lines up and the beam hits the star |
 | 02 Perfect Shot | `perfect-shot.html` | Stop when the ball is inside the hoop. Some shots rim out, and Level 4 needs both balls in at once |
 | 03 Sword Gap | `sword-gap.html` | Stop when the sword fits its glowing outline: swinging, spinning, sliding, two at once, then thrown |
+| 04 Match the Sketch | `match-the-sketch.html` | Stop when the animal lands exactly on its pencil sketch: same place, same size, same legs |
 
 ## How it's built
 
