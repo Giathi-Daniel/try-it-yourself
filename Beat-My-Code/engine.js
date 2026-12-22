@@ -1,5 +1,5 @@
 const canvas = document.getElementById('c');
-const ctx = canvas.getContext('2d');
+let ctx = canvas.getContext('2d');
 const W = canvas.width, H = canvas.height;
 const FPS = 60;
 const FONT = 'Inter, system-ui, sans-serif';
