@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tonight's sky planetarium</title>
+<meta name="description" content="A planetarium in the browser: the real night sky above you, with a guided tour of what is up tonight.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Marcellus&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="back" aria-hidden="true"></canvas>
+<canvas id="sky" tabindex="0" role="application" aria-label="Map of the sky. Drag or use the arrow keys to look around, plus and minus to zoom. Use the search box to find objects by name."></canvas>
+
+<div id="ui">
+  <main id="panel" tabindex="-1">
+    <section id="home">
+      <div><h1 id="title">Tonight's sky</h1><button class="link" id="place">Change place or date</button></div>
+      <p id="sum">Loading the star catalogue…</p>
+      <button class="main" id="start" disabled>Start the guided tour</button>
+      <ol id="stops"></ol>
+      <p class="soft" id="credit">Positions are calculated with Astronomy Engine. Stars and Milky Way outline: d3-celestial by Olaf Frohn. Glows of nebulae and galaxies are illustrations.</p>
+    </section>
+    <section id="stop" hidden aria-live="polite">
+      <div id="steps" aria-hidden="true"></div>
+      <h2 id="s-title"></h2>
+      <p class="where" id="s-where"></p>
+      <p id="s-text"></p>
+      <p class="tip" id="s-tip"></p>
+      <button id="s-tele"></button>
+      <div class="row"><button id="auto" aria-pressed="false">Auto-play</button><button id="voice" aria-pressed="false">Read aloud</button><button id="end">End tour</button></div>
+      <div class="row nav"><button id="prev">Back</button><button class="main" id="next" style="flex:1">Next stop</button></div>
+    </section>
+    <section id="info" hidden>
+      <div><h2 id="i-title"></h2><p class="soft" id="i-kind"></p></div>
+      <p id="i-text"></p>
+      <dl id="i-data"></dl>
+      <div class="row"><button id="i-go">Centre it</button><button id="i-tele">Zoom in</button><button class="main" id="i-close">Close</button></div>
+    </section>
+  </main>
+
+  <div id="tools">
+    <div id="find">
+      <input id="q" type="text" placeholder="Find a star or planet" aria-label="Find a star, planet or constellation" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+      <ul id="hits" role="listbox" hidden></ul>
+    </div>
+    <button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button>
+    <button id="view" aria-expanded="false" aria-controls="layers">View</button>
+    <div id="layers" hidden></div>
+  </div>
+  <div id="free"></div>
+
+  <div id="time">
+    <div id="clock">–</div><div id="phase"></div>
+    <div class="row" style="flex-wrap:nowrap"><button id="play" aria-pressed="false">Play</button><button id="now">Now</button></div>
+    <input id="scrub" type="range" min="0" max="1" step="1" aria-label="Time of night">
+    <div class="ends"><span id="t0"></span><span id="t1"></span></div>
+  </div>
+</div>
+
+<dialog id="where" aria-labelledby="w-h">
+  <form id="w-form" method="dialog">
+    <h2 id="w-h">Place and date</h2>
+    <label>Nearest city<select id="w-city"></select></label>
+    <div class="two"><label>Latitude<input id="w-lat" inputmode="text" autocomplete="off"></label><label>Longitude<input id="w-lon" inputmode="text" autocomplete="off"></label></div>
+    <p class="soft">Degrees, with south and west negative. Your place stays in this browser.</p>
+    <label>Night of<input id="w-date" type="date" min="1900-01-01" max="2100-12-31"></label>
+    <p id="err" role="alert"></p>
+    <div class="row"><button class="main" id="w-ok" type="submit" style="flex:1">Show this sky</button><button id="w-tonight" type="button">Tonight</button><button id="w-no" type="button">Cancel</button></div>
+  </form>
+</dialog>
+<div id="red" hidden></div>
+
+<script src="vendor/astronomy.browser.min.js"></script>
+<script src="stars.js"></script>
+<script src="milkyway.js"></script>
+<script src="content.js"></script>
+<script src="sky.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
