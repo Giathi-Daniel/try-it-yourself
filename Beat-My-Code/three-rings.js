@@ -109,4 +109,9 @@ function draw(level, t, result) {
   ctx.restore();
 }
 
-defineChallenge({ draw, check });
+defineChallenge({
+  draw,
+  check,
+  hook: ['Pause when the beam', 'hits the star ★'],
+  hint: 'Pause when the beam hits the star',
+});

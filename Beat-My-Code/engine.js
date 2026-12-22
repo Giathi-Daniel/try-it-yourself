@@ -84,8 +84,8 @@ function hook(t) {
   ctx.fillRect(0, 0, W, H);
   text('CAN YOU BEAT', W / 2, 700, 110, '#ffffff');
   text('ALL 5 LEVELS?', W / 2, 830, 110, '#facc15');
-  text('Pause when the beam', W / 2, 1010, 54, '#e9d5ff', 800);
-  text('hits the star ★', W / 2, 1080, 54, '#e9d5ff', 800);
+  text(challenge.hook[0], W / 2, 1010, 54, '#e9d5ff', 800);
+  text(challenge.hook[1], W / 2, 1080, 54, '#e9d5ff', 800);
   ctx.globalAlpha = 1;
 }
 
@@ -128,7 +128,7 @@ function render(t, paused = false) {
       ctx.fillStyle = `rgba(255, 255, 255, ${0.35 * fade})`;
       ctx.fillRect(0, 0, W, H);
     }
-    if (lv.local < 1.4) text('Pause when the beam hits the star', W / 2, 1560, 44, `rgba(233, 213, 255, ${1 - clamp01((lv.local - 1) / 0.4)})`, 700);
+    if (lv.local < 1.4) text(challenge.hint, W / 2, 1560, 44, `rgba(233, 213, 255, ${1 - clamp01((lv.local - 1) / 0.4)})`, 700);
     const result = resultAt(t);
     if (result || paused) verdict(lv, result, paused);
   }
