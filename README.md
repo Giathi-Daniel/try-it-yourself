@@ -39,6 +39,7 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [A-Letter-For-You](A-Letter-For-You) | An envelope that opens to a letter for your partner, best friend or family, with music-box music, a classic quote and your own song link. Put in their name and send it. |
 | [Christmas-Letter](Christmas-Letter) | A letter for someone far away this Christmas: the envelope opens, the note writes itself, a candle lights. |
 | [Gradient-Candy-Buttons](Gradient-Candy-Buttons) | Colourful gradient buttons in pure CSS. |
+| [How-A-Text-Crosses-The-Ocean](How-A-Text-Crosses-The-Ocean) | A 3D film of one text message crossing the world in Three.js: real bits, real AES encryption, laser light and undersea cables, raced against a satellite. Pick your own cities and message. |
 | [How-APIs-Work](How-APIs-Work) | An animated explainer of an API call: DNS, TCP, TLS, request, middleware, database and response. |
 | [How-Websites-Work](How-Websites-Work) | An animated explainer of what a website is: files, HTML, CSS, JS, the DOM, the render pipeline and the back-end. |
 | [Messy-To-Clean-API](Messy-To-Clean-API) | The same Express route written badly, then cleaned up with security and best practices. |
