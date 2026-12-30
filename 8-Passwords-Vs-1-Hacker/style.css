@@ -1,0 +1,25 @@
+:root{color-scheme:dark;--ink:#1d1147;--red:#ff3b4e;--lime:#c8ff4d}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;background:#130a33;color:#fff;font:500 18px/1.35 "Bricolage Grotesque","Segoe UI",sans-serif;overflow:hidden}
+#view{flex:1;position:relative;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform:translate(-50%,-50%);overflow:hidden}
+canvas{position:absolute;inset:0;width:1280px;height:720px;display:block}
+#ink{position:absolute;inset:0;background:var(--ink)}
+/* labels drawn over the film */
+#hud{position:absolute;inset:0;font:700 30px/1.1 "Bricolage Grotesque",sans-serif}
+#hud div{position:absolute;white-space:pre-line}
+.big{font-weight:800;letter-spacing:-.025em;line-height:.95}
+.mono{font-family:"JetBrains Mono",monospace;font-weight:700;letter-spacing:-.02em}
+.b{background:var(--ink);padding:.12em .34em .18em;border-radius:.16em}
+.r{background:var(--red)}
+.g{background:var(--lime);color:var(--ink)}
+.c{left:0!important;right:0;text-align:center}
+.w{text-shadow:0 .03em .3em #1d1147aa,0 0 .06em #1d1147}
+/* player */
+#bar{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center;padding:12px 20px 14px}
+#play{min-width:92px;min-height:44px;border:0;border-radius:10px;background:var(--lime);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+#scrub{width:100%;height:32px;accent-color:var(--lime)}
+#say{grid-column:1/-1;margin:0;min-height:2.7em;text-align:center;text-wrap:balance}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.film #bar{display:none}
