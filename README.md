@@ -41,6 +41,8 @@ Short web mini-projects. Most have no build step: open the HTML file in a browse
 | [Gradient-Candy-Buttons](Gradient-Candy-Buttons) | Colourful gradient buttons in pure CSS. |
 | [How-A-Text-Crosses-The-Ocean](How-A-Text-Crosses-The-Ocean) | A 3D film of one text message crossing the world in Three.js: real bits, real AES encryption, laser light and undersea cables, raced against a satellite. Pick your own cities and message. |
 | [8-Passwords-Vs-1-Hacker](8-Passwords-Vs-1-Hacker) | A 3D film in Three.js: eight characters fall as their passwords are cracked. Real MD5 hashes, slow hashing, password reuse, phishing and passkeys. |
+| [You-Cant-Build-This](You-Cant-Build-This) | A canvas film that starts with one switch and ends with the chip in your phone: glass tubes, printing with light, tin droplets, mirrors and 19 billion transistors. |
+| [Phone-Projector](Phone-Projector) | A toon-shaded Three.js film that shows how to turn a phone into a projector with a shoebox and a magnifying glass, flipped and mirrored like real optics. |
 | [How-APIs-Work](How-APIs-Work) | An animated explainer of an API call: DNS, TCP, TLS, request, middleware, database and response. |
 | [How-Websites-Work](How-Websites-Work) | An animated explainer of what a website is: files, HTML, CSS, JS, the DOM, the render pipeline and the back-end. |
 | [Messy-To-Clean-API](Messy-To-Clean-API) | The same Express route written badly, then cleaned up with security and best practices. |
